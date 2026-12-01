@@ -1,0 +1,5 @@
+
+
+function GitStageLocalFiles {
+  git add .;
+}
