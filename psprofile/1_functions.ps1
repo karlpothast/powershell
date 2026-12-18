@@ -1,27 +1,3 @@
-function cd_realcloud_sln_directory
-{
-  $realCloudSlnDirectory="$HOME\source\repos\RealCloud-Imaging\RealCloud\";  Clear-Host; Set-Location $realCloudSlnDirectory;
-}
-
-function searchRealCloudCode {
-    param(
-        [Parameter(Mandatory = $true)]
-        [string]$pattern
-    )
-
-    rg $pattern `
-       --files-with-matches `
-       --iglob '!C:\Users\KarlPothast\source\repos\RealCloud-Imaging\RealCloud\Desktop\wwwroot\cassette-cache\**' `
-       --iglob '!C:\Users\KarlPothast\source\repos\RealCloud-Imaging\RealCloud\Offline\wwwroot\cassette-cache\**' `
-       --iglob '!C:\Users\KarlPothast\source\repos\RealCloud-Imaging\RealCloud\RealCloud.Core\**' `
-       -i
-}
-
-function getRealCloudSolutionDirectory()
-{
-  Write-Host $Env:RCI_SLN_PATH;
-}
-
 function la {
     eza --all --icons --group-directories-first --classify --grid    
 }
@@ -31,7 +7,7 @@ function nj {
 }
 
 function web {  
-  live-server;f
+  live-server;
 }
 
 function dev {  
@@ -56,20 +32,12 @@ function upDirectory {
   Set-Location ..
 }
 
-function real_cloud_app_scenarios {
-  C:\Users\KarlPothast\source\workspaces\javascript\node-js\launchers\choose_app_scenario.ps1;
-}
-
 function kill_nodejs_puppeteer {
   C:\Users\KarlPothast\source\workspaces\javascript\node-js\launchers\kill_nodejs_puppeteer.ps1
 }
 
 function create_web_app {
   C:\Users\KarlPothast\source\workspaces\javascript\apps\codegenerator\cli\createWebApp.ps1
-}
-
-function open_rci_test_site() {
-	node "C:\Users\KarlPothast\source\workspaces\javascript\node-js\launchers\actions\rci-test.js" --tag=puppeteer-run;
 }
 
 function get_alias_origin() {
@@ -391,9 +359,9 @@ function simulate_pullrequest_from_staged {
 	Remove-Item $stagedDiffFilePath;
  }
 
- $realCloudSlnDirectory="$HOME\source\repos\RealCloud-Imaging\RealCloud\";  
+ $CloudSlnDirectory="$HOME\source\repos\Cloud-Imaging\Cloud\";  
  #Clear-Host; 
- Set-Location $realCloudSlnDirectory;
+ Set-Location $CloudSlnDirectory;
  
  git diff --cached > $stagedDiffFilePath;
  "diff file created";
@@ -526,7 +494,7 @@ function Remove-BOM {
 }
 
 function Import_API_TestingFiles_ToCurrentDir {
-    $appSettings_sourcePath = "C:\Users\KarlPothast\source\repos\RealCloudAPITestingFiles\*"
+    $appSettings_sourcePath = "C:\Users\KarlPothast\source\repos\CloudAPITestingFiles\*"
     $destinationPath = Get-Location  # current working directory
 
     if (Test-Path $appSettings_sourcePath) {
@@ -537,7 +505,7 @@ function Import_API_TestingFiles_ToCurrentDir {
     }
 }
 
-function RemoveBOMFromFileForReal {
+function RemoveBOMFromFileFor {
     [CmdletBinding()]
     param(
         [Parameter(Mandatory, Position = 0)]
@@ -887,11 +855,11 @@ function Get-FileEncodingReport {
 
 
 function cd_integration_project {
-  cd C:\Users\KarlPothast\source\repos\RealCloud-Imaging\RealCloud\RealCloud.API.IntegrationTests;
+  cd C:\Users\KarlPothast\source\repos\Cloud-Imaging\Cloud\Cloud.API.IntegrationTests;
 }
 
 function cd_apitests {
-  cd C:\Users\KarlPothast\source\repos\RealCloud-Imaging\RealCloud\bin\API.Tests;
+  cd C:\Users\KarlPothast\source\repos\Cloud-Imaging\Cloud\bin\API.Tests;
 }
 
 function dotnet_new_console_app {
