@@ -56,10 +56,10 @@ Set-Alias web live-server;
 Set-Alias jsapps navigate_to_jsapps_dir;
 Set-Alias rmlogs Remove-ConsoleLogLines;
 
-# realcloud app
-Set-Alias rc cd_realcloud_sln_directory;
-Set-Alias rcapi cd_realcloud_api_directory;
-Set-Alias api cd_realcloud_api_directory;
+# cloud app
+Set-Alias rc cd_cloud_sln_directory;
+Set-Alias rcapi cd_cloud_api_directory;
+Set-Alias api cd_cloud_api_directory;
 Set-Alias rctest cd_integration_project;
 Set-Alias rctests cd_integration_project;
 Set-Alias rcapitests cd_integration_project;
@@ -68,10 +68,10 @@ Set-Alias testproj cd_integration_project;
 
 # git
 Set-Alias main C:\Users\KarlPothast\source\workspaces\git\branches\mergeMainIntoMyFeatureBranch_pickList.ps1
-Set-Alias cd_git_root cd_realcloud_sln_directory;
-Set-Alias gitdir cd_realcloud_sln_directory;
+Set-Alias cd_git_root cd_cloud_sln_directory;
+Set-Alias gitdir cd_cloud_sln_directory;
 Set-Alias untracked C:\Users\KarlPothast\source\workspaces\git\untrack-ignore\0-list_all_untracked.ps1
-Set-Alias rcdir cd_realcloud_sln_directory;
+Set-Alias rcdir cd_cloud_sln_directory;
 Set-Alias refresh C:\Users\KarlPothast\source\workspaces\git\branches\mergeLatestReleaseIntoLocalBranches_pickList.ps1;
 Set-Alias remotes get_remotes
 Set-Alias simpr simulate_pullrequest_from_staged;
@@ -80,16 +80,16 @@ Set-Alias phantoms git-phantom-files;
 Set-Alias stg GitStageLocalFiles;
 Set-Alias pushed C:\Users\KarlPothast\source\workspaces\git\push\hasBranchBeenPushed.ps1;
 
-# real cloud app
-Set-Alias search searchRealCloudCode;
-Set-Alias rcweb C:\Users\KarlPothast\source\workspaces\development\visual_studio\aspNetWebForms\startRealCloud.ps1
+#  cloud app
+Set-Alias search searchCloudCode;
+Set-Alias rcweb C:\Users\KarlPothast\source\workspaces\development\visual_studio\aspNetWebForms\startCloud.ps1
 Set-Alias sandbox New-SandBox;
 
-# real cloud node.js
-Set-Alias automagic real_cloud_app_scenarios
-Set-Alias actions real_cloud_app_scenarios
+#  cloud node.js
+Set-Alias automagic _cloud_app_scenarios
+Set-Alias actions _cloud_app_scenarios
 Set-Alias stop_actions kill_nodejs_puppeteer
-#Set-Alias test open_rci_test_site
+#Set-Alias test open__test_site
 
 # asp.net
 Set-Alias asp Start-IISExpressOnAvailablePort;
@@ -108,7 +108,7 @@ Set-Alias tests C:\Users\KarlPothast\Documents\WindowsPowerShell\Scripts\dotnet\
 Set-Alias t C:\Users\KarlPothast\Documents\WindowsPowerShell\Scripts\dotnet\tests\tests_main_menu.ps1;
 Set-Alias apitests cd_apitests;
 
-Set-Alias resetdb C:\Users\KarlPothast\source\repos\RealCloudPowershell\reset_db.ps1;
+Set-Alias resetdb C:\Users\KarlPothast\source\repos\CloudPowershell\reset_db.ps1;
 Set-Alias saveimg C:\Users\KarlPothast\source\workspaces\powershell\imaging\saveClipboardImgDataToFile.ps1;
 Set-Alias colors C:\Users\KarlPothast\source\workspaces\powershell\utilities\terminal\Show-PowerShellColors.ps1;
 Set-Alias png2ico C:\Users\KarlPothast\source\workspaces\powershell\imaging\convertPngToIco.ps1;
@@ -119,12 +119,12 @@ Set-Alias pgcfg edit_postgres_config;
 Set-Alias gitready C:\Users\KarlPothast\source\workspaces\git\validate\git_ready.ps1;
 Set-Alias utfdir C:\Users\KarlPothast\source\workspaces\powershell\files_directories\utfdir.ps1;
 Set-Alias isutf C:\Users\KarlPothast\source\workspaces\powershell\files_directories\isutf.ps1;
-Set-Alias rmbom RemoveBOMFromFileForReal;
+Set-Alias rmbom RemoveBOMFromFileFor;
 Set-Alias rmbomall ConvertToUtf8RmBomRecursively;
 Set-Alias cpath copypath_picklist;
 Set-Alias rptbom Get-FileEncodingReport;
-Set-Alias copyappsettings C:\Users\KarlPothast\source\repos\RealCloudAPITestingFiles_Examples\import_test_settings.bat;
-Set-Alias cptestsettings C:\Users\KarlPothast\source\repos\RealCloudAPITestingFiles_Examples\import_test_settings.bat;
+Set-Alias copyappsettings C:\Users\KarlPothast\source\repos\CloudAPITestingFiles_Examples\import_test_settings.bat;
+Set-Alias cptestsettings C:\Users\KarlPothast\source\repos\CloudAPITestingFiles_Examples\import_test_settings.bat;
 Set-Alias merge C:\Users\KarlPothast\source\workspaces\git\branches\mergeUpdatesFrom_refresh\mergeUpdates_FromAny_ToAny.ps1;
 Set-Alias branchu C:\Users\KarlPothast\source\workspaces\git\branches\mergeUpdatesFrom_refresh\mergeUpdates_FromAny_ToAny.ps1;
 Set-Alias dir2json Get-JsonEscapedPath;
